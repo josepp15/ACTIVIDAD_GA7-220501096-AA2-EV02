@@ -22,6 +22,15 @@
         <p><label>Correo: </label><input type="text" name="correo"></p>
         <button type="submit" >Enviar</button>
    
-    </form>
+  </form>
+        
+        <h1>Ver lista de clientes</h1>
+        <p>Para ver los datos cargados de los clientes haga click en el siguiente boton</p>
+        <form action="SvFomulario" method="GET">
+            <button type="submit" >MOSTRAR CLIENTES</button>     
+        </form>    
+        
+        
+        
     </body>
 </html>

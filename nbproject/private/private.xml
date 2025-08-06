@@ -5,7 +5,8 @@
         <group>
             <file>file:/D:/Documents/NetBeansProjects/ACTIVIDAD_GA7-220501096-AA2-EV02/src/java/Servlets/SvFormulario.java</file>
             <file>file:/D:/Documents/NetBeansProjects/ACTIVIDAD_GA7-220501096-AA2-EV02/web/Index.jsp</file>
-            <file>file:/D:/Documents/NetBeansProjects/ACTIVIDAD_GA7-220501096-AA2-EV02/src/java/Servlets/SvUsuarios.java</file>
+            <file>file:/D:/Documents/NetBeansProjects/ACTIVIDAD_GA7-220501096-AA2-EV02/web/mostrarClientes.jsp</file>
+            <file>file:/D:/Documents/NetBeansProjects/ACTIVIDAD_GA7-220501096-AA2-EV02/src/java/logica/Cliente.java</file>
         </group>
     </open-files>
 </project-private>

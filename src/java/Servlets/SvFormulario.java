@@ -6,11 +6,15 @@ package Servlets;
 
 import java.io.IOException;
 import java.io.PrintWriter;
+import java.util.ArrayList;
+import java.util.List;
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
+import javax.servlet.http.HttpSession;
+import logica.Cliente;
 
 
 @WebServlet(name = "SvFormulario", urlPatterns = {"/SvFormulario"})
@@ -26,7 +30,20 @@ public class SvFormulario extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
-        processRequest(request, response);
+        
+        List<Cliente>listaCliente = new ArrayList<>();
+        listaCliente.add(new Cliente("123456","juan", "vazques", "123456", "juan@gmail.com"));
+        listaCliente.add(new Cliente("456789","jose", "lopez", "310254", "jose@gmail.com"));
+        listaCliente.add(new Cliente("785421","miguel", "martinez", "3205874", "miguel@gmail.com"));
+        listaCliente.add(new Cliente("963258","oscar", "peres", "32269874", "oscar@gmail.com"));
+        
+        HttpSession misesion = request.getSession();
+        misesion.setAttribute("listaClientes", listaCliente);
+        
+        response.sendRedirect("mostrarClientes.jsp");
+        
+        
+        
     }
 
     
